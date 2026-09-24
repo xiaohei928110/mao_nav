@@ -100,7 +100,7 @@ export const mockData = {
         {
           "id": "site-1781871322921",
           "name": "谷歌浏览器",
-          "url": "https://www.google.com/intl/zh-CN/chrome/",
+          "url": "https://www.google.cn/intl/zh-CN_ALL/chrome/fallback/",
           "description": "浏览器",
           "icon": "https://favicon.im/www.google.com?larger=true"
         },
