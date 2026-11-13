@@ -521,7 +521,7 @@ export const mockData = {
         {
           "id": "slack",
           "name": "BW002",
-          "url": "https://www.betwayplaymcity.com",
+          "url": "https://www.biweiwc.com/",
           "description": "文案借鉴",
           "icon": "/sitelogo/slack.com.ico"
         },
