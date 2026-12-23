@@ -213,10 +213,17 @@ export const mockData = {
         },
         {
           "id": "aws",
-          "name": "WP试验站",
+          "name": "论坛试验站01",
           "url": "http://www.wdwz668.top/",
           "description": "个人WP调整网站",
           "icon": "/sitelogo/aws.amazon.com.ico"
+        },
+        {
+          "id": "site-1798028730477",
+          "name": "论坛实验站02",
+          "url": "http://www.us16889.com/",
+          "description": "",
+          "icon": ""
         },
         {
           "id": "aliyun",
