@@ -206,8 +206,8 @@ export const mockData = {
         },
         {
           "id": "vercel",
-          "name": "资料论坛",
-          "url": "http://www.us16889.com/",
+          "name": "飞书资料",
+          "url": "https://my.feishu.cn/wiki/CEpuwVzMyi7hgpkmcvTcvbLl6vh?from=from_copylink",
           "description": "个人资料论坛",
           "icon": "/sitelogo/vercel.com.ico"
         },
